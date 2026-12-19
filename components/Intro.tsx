@@ -105,7 +105,7 @@ export default function Intro({ guest, onLight, onOpen, onDone }: Props) {
     setTimeout(onDone, 3300);
   };
 
-  const panel = "absolute top-0 h-full w-1/2 overflow-hidden bg-wine";
+  const panel = "absolute top-0 h-full w-1/2 overflow-hidden bg-dawn";
   const studs = {
     backgroundImage: "radial-gradient(circle, rgba(184,145,63,.35) 1.5px, transparent 2px)",
     backgroundSize: "28px 28px",
@@ -113,7 +113,7 @@ export default function Intro({ guest, onLight, onOpen, onDone }: Props) {
   const ease = [0.76, 0, 0.24, 1] as const;
 
   return (
-    <div className={`fixed inset-0 z-[100] overflow-hidden bg-night ${stage === "open" ? "pointer-events-none" : ""}`}>
+    <div className={`fixed inset-0 z-[100] overflow-hidden bg-dawn ${stage === "open" ? "pointer-events-none" : ""}`}>
       {/* the two palace doors */}
       <motion.div
         className={`${panel} left-0 border-r border-gold/60`}

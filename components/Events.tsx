@@ -27,7 +27,7 @@ function Card({ e, i }: { e: EventItem; i: number }) {
           my.set(0);
         }}
         style={{ rotateX: rx, rotateY: ry, transformStyle: "preserve-3d" }}
-        className="relative flex h-[60vh] flex-col overflow-hidden rounded-3xl border border-gold/40 bg-gradient-to-br from-wine to-night p-7 text-ivory shadow-2xl md:p-9"
+        className="relative flex h-[60vh] flex-col overflow-hidden rounded-3xl border border-gold/50 bg-gradient-to-br from-[#582637] to-[#44202e] p-7 text-ivory shadow-2xl md:p-9"
       >
         <Mandala className="absolute -right-24 -top-24 h-80 w-80 text-gold/25" duration={90} />
         <div className="relative flex items-start justify-between">
@@ -42,15 +42,15 @@ function Card({ e, i }: { e: EventItem; i: number }) {
         </div>
 
         <div className="relative mt-auto" style={{ transform: "translateZ(40px)" }}>
-          <h3 className="font-script text-5xl text-blush md:text-6xl">{e.name}</h3>
+          <h3 className="font-script text-5xl text-[#fae2cc] md:text-6xl">{e.name}</h3>
           <div className="my-4 h-px bg-gradient-to-r from-gold via-gold/40 to-transparent" />
           <p className="font-sans text-xs uppercase tracking-[0.3em] text-gold">{e.date}</p>
           <p className="mt-1 font-serif text-3xl font-semibold">{e.time}</p>
-          <p className="mt-3 text-lg text-ivory/80">{e.venue}</p>
-          <p className="mt-1 text-sm italic text-ivory/55">{e.note}</p>
+          <p className="mt-3 text-lg text-ivory/85">{e.venue}</p>
+          <p className="mt-1 text-sm italic text-ivory/65">{e.note}</p>
           <button
             onClick={() => downloadIcs(e)}
-            className="mt-5 rounded-full border border-gold/60 px-5 py-2 font-sans text-[11px] uppercase tracking-[0.25em] text-gold transition hover:bg-gold hover:text-night"
+            className="mt-5 rounded-full border border-gold/60 px-5 py-2 font-sans text-[11px] uppercase tracking-[0.25em] text-[#fae2cc] transition hover:bg-gold hover:text-ink"
           >
             + Add to calendar
           </button>
@@ -80,11 +80,11 @@ export default function Events() {
   const bar = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section ref={ref} style={{ height: `${events.length * 90 + 20}vh` }} className="relative bg-night">
+    <section ref={ref} style={{ height: `${events.length * 90 + 20}vh` }} className="relative bg-[#fae2cc]">
       <div className="sticky top-0 flex h-screen flex-col justify-center overflow-hidden">
         <div className="mb-8 px-[8vw]">
-          <p className="font-sans text-xs uppercase tracking-[0.5em] text-gold">Join the celebrations</p>
-          <h2 className="gold-text mt-2 font-script text-5xl sm:text-7xl">The Ceremonies</h2>
+          <p className="font-sans text-xs uppercase tracking-[0.5em] text-antique">Join the celebrations</p>
+          <h2 className="gold-text-dark mt-2 font-script text-5xl sm:text-7xl">The Ceremonies</h2>
         </div>
 
         <motion.div ref={track} style={{ x }} className="flex w-max gap-[4vw] px-[8vw]">

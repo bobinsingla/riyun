@@ -66,8 +66,8 @@ export default function Sparkles() {
 
     const star = (x: number, y: number, r: number, a: number) => {
       ctx.globalAlpha = Math.max(a, 0);
-      ctx.fillStyle = "#d9b25f";
-      ctx.shadowColor = "#f1d48a";
+      ctx.fillStyle = "#c49a58";
+      ctx.shadowColor = "#fae2cc";
       ctx.shadowBlur = 8;
       ctx.beginPath();
       ctx.arc(x, y, r, 0, Math.PI * 2);

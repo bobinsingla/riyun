@@ -15,8 +15,8 @@ html.lenis body {
 }
 
 body {
-  background: #fbf6ee;
-  color: #2b1d20;
+  background: #fffaf3;
+  color: #3f3438;
   overflow-x: clip;
 }
 
@@ -28,11 +28,20 @@ body {
 
 .text-outline {
   color: transparent;
-  -webkit-text-stroke: 1px #b8913f;
+  -webkit-text-stroke: 1px #c7a76a;
 }
 
 .gold-text {
-  background: linear-gradient(110deg, #8a6a24 0%, #f6e3a1 25%, #c5a059 45%, #fff0b8 60%, #8a6a24 100%);
+  background: linear-gradient(110deg, #80602f 0%, #ead39a 25%, #c7a76a 45%, #fff1c9 60%, #80602f 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+.gold-text-dark {
+  background: linear-gradient(110deg, #765023 0%, #a87832 28%, #80602f 52%, #b58a45 76%, #765023 100%);
   background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -42,8 +51,8 @@ body {
 
 .paper {
   background-image:
-    radial-gradient(circle at 20% 10%, rgba(243, 217, 212, 0.5), transparent 40%),
-    radial-gradient(circle at 80% 90%, rgba(184, 145, 63, 0.12), transparent 40%);
+    radial-gradient(circle at 20% 10%, rgba(237, 183, 153, 0.45), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(196, 154, 88, 0.12), transparent 40%);
 }
 
 .ornament {
@@ -51,14 +60,14 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  color: #b8913f;
+  color: #c7a76a;
 }
 .ornament::before,
 .ornament::after {
   content: "";
   height: 1px;
   width: 4rem;
-  background: linear-gradient(90deg, transparent, #b8913f, transparent);
+  background: linear-gradient(90deg, transparent, #c7a76a, transparent);
 }
 
 @keyframes twinkle {

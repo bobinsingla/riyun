@@ -22,11 +22,11 @@ export default function Message() {
   const words = wedding.invitation.split(" ");
 
   return (
-    <section ref={ref} className="relative overflow-hidden bg-ivory px-6 py-40">
+    <section ref={ref} className="relative overflow-hidden bg-[#edb799] px-6 py-40">
       <Mandala className="absolute left-1/2 top-1/2 -ml-[40vh] -mt-[40vh] h-[80vh] w-[80vh] text-gold/20" duration={160} />
       <CornerFrame className="text-gold/60" />
       <div className="relative mx-auto max-w-4xl text-center">
-        <Flourish className="mx-auto mb-8 h-6 w-56 text-gold" />
+        <Flourish className="mx-auto mb-8 h-6 w-56 text-antique" />
         <p className="font-sans text-xs uppercase tracking-[0.5em] text-rose">॥ Shri Ganeshaya Namah ॥</p>
         <p className="mt-10 font-serif text-3xl leading-snug text-wine sm:text-5xl sm:leading-tight">
           {words.map((w, i) => (
@@ -36,7 +36,7 @@ export default function Message() {
           ))}
         </p>
         <div className="ornament mt-14">
-          <span className="font-script text-3xl text-gold">
+          <span className="font-script text-3xl text-antique">
             {wedding.groom} &amp; {wedding.bride}
           </span>
         </div>

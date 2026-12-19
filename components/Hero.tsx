@@ -28,7 +28,7 @@ export default function Hero({ started }: { started: boolean }) {
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ["start start", "end end"] });
 
-  const bg = useTransform(p, [0, 0.5, 1], ["#12081a", "#6e2442", "#f6d9bf"]);
+  const bg = useTransform(p, [0, 0.5, 1], ["#edb799", "#f5cdb2", "#fae2cc"]);
   const starsO = useTransform(p, [0, 0.5], [1, 0]);
   const sunY = useTransform(p, [0, 1], ["34vh", "-22vh"]);
   const mScale = useTransform(p, [0, 1], [0.8, 1.5]);
@@ -37,16 +37,16 @@ export default function Hero({ started }: { started: boolean }) {
   const farY = useTransform(p, [0, 1], [0, 40]);
   const palaceY = useTransform(p, [0, 1], [0, 90]);
   const frontY = useTransform(p, [0, 1], [0, 160]);
-  const farFill = useTransform(p, [0, 1], ["#2a1236", "#e0a08f"]);
-  const palaceFill = useTransform(p, [0, 1], ["#1a0b22", "#8a3a52"]);
-  const frontFill = useTransform(p, [0, 1], ["#0b050f", "#5a1d33"]);
+  const farFill = useTransform(p, [0, 1], ["#582637", "#d99b83"]);
+  const palaceFill = useTransform(p, [0, 1], ["#44202e", "#8a5d4d"]);
+  const frontFill = useTransform(p, [0, 1], ["#351923", "#582637"]);
 
   const aO = useTransform(p, [0, 0.3, 0.45], [1, 1, 0]);
   const aY = useTransform(p, [0, 0.45], [0, -140]);
   const aS = useTransform(p, [0, 0.45], [1, 0.85]);
   const bO = useTransform(p, [0.42, 0.58, 0.88, 0.98], [0, 1, 1, 0]);
   const bY = useTransform(p, [0.42, 0.58], [70, 0]);
-  const bColor = useTransform(p, [0.5, 0.85], ["#fbf6ee", "#4b1226"]);
+  const bColor = useTransform(p, [0.5, 0.85], ["#fffaf3", "#3f3438"]);
   const hintO = useTransform(p, [0, 0.08], [1, 0]);
 
   return (
@@ -86,8 +86,8 @@ export default function Hero({ started }: { started: boolean }) {
           className="absolute bottom-[18vh] left-1/2 -ml-[13vh] h-[26vh] w-[26vh]"
           aria-hidden
         >
-          <div className="absolute -inset-[12vh] rounded-full bg-[#ffcf8a]/40 blur-3xl" />
-          <div className="absolute inset-0 rounded-full bg-gradient-to-b from-[#fff1c1] to-[#ffb86b]" />
+          <div className="absolute -inset-[12vh] rounded-full bg-[#fff0db]/55 blur-3xl" />
+          <div className="absolute inset-0 rounded-full bg-gradient-to-b from-[#fff3d6] to-[#d6b276]" />
         </motion.div>
 
         {/* big mandala */}
@@ -134,11 +134,11 @@ export default function Hero({ started }: { started: boolean }) {
             <rect x="866" y="150" width="14" height="150" />
             <path d="M863 150 Q873 122 883 150Z" />
           </motion.g>
-          <path className="win" d="M700 300 V262 Q700 244 720 244 Q740 244 740 262 V300Z" fill="#ffd27a" />
-          <rect className="win" x="640" y="232" width="14" height="26" rx="7" fill="#ffd27a" />
-          <rect className="win" x="786" y="232" width="14" height="26" rx="7" fill="#ffd27a" />
-          <rect className="win" x="496" y="212" width="10" height="20" rx="5" fill="#ffd27a" />
-          <rect className="win" x="926" y="212" width="10" height="20" rx="5" fill="#ffd27a" />
+          <path className="win" d="M700 300 V262 Q700 244 720 244 Q740 244 740 262 V300Z" fill="#fff1c9" />
+          <rect className="win" x="640" y="232" width="14" height="26" rx="7" fill="#fff1c9" />
+          <rect className="win" x="786" y="232" width="14" height="26" rx="7" fill="#fff1c9" />
+          <rect className="win" x="496" y="212" width="10" height="20" rx="5" fill="#fff1c9" />
+          <rect className="win" x="926" y="212" width="10" height="20" rx="5" fill="#fff1c9" />
         </motion.svg>
 
         <motion.svg
@@ -154,13 +154,13 @@ export default function Hero({ started }: { started: boolean }) {
         {/* TEXT A: names */}
         <motion.div
           style={{ opacity: aO, y: aY, scale: aS }}
-          className="absolute inset-0 z-20 flex flex-col items-center justify-center px-6 pb-16 text-center text-ivory"
+          className="absolute inset-0 z-20 flex flex-col items-center justify-center px-6 pb-16 text-center text-ink"
         >
           <motion.p
             initial={{ opacity: 0, letterSpacing: "0.1em" }}
             animate={started ? { opacity: 1, letterSpacing: "0.45em" } : {}}
             transition={{ duration: 1.8, delay: 0.3 }}
-            className="font-sans text-[11px] uppercase text-blush sm:text-xs"
+            className="font-sans text-[11px] uppercase text-wine sm:text-xs"
           >
             {wedding.tagline}
           </motion.p>
@@ -183,7 +183,7 @@ export default function Hero({ started }: { started: boolean }) {
               initial={{ scale: 0, opacity: 0 }}
               animate={started ? { scale: 1, opacity: 1 } : {}}
               transition={{ delay: 1.3, type: "spring", stiffness: 110 }}
-              className="gold-text block text-5xl sm:text-6xl"
+              className="gold-text-dark block text-5xl sm:text-6xl"
             >
               &amp;
             </motion.span>
@@ -206,7 +206,7 @@ export default function Hero({ started }: { started: boolean }) {
             initial={{ opacity: 0 }}
             animate={started ? { opacity: 1 } : {}}
             transition={{ delay: 2.4, duration: 1.2 }}
-            className="mt-6 font-serif text-xl italic text-ivory/80"
+            className="mt-6 font-serif text-xl italic text-ink/80"
           >
             cordially invite you to their engagement
           </motion.p>
@@ -227,7 +227,7 @@ export default function Hero({ started }: { started: boolean }) {
         {/* scroll cue */}
         <motion.div
           style={{ opacity: hintO }}
-          className="absolute bottom-8 left-1/2 z-30 flex -translate-x-1/2 flex-col items-center gap-2 text-ivory/80"
+          className="absolute bottom-8 left-1/2 z-30 flex -translate-x-1/2 flex-col items-center gap-2 text-ink/80"
         >
           <span className="font-sans text-[10px] uppercase tracking-[0.4em]">Scroll</span>
           <motion.span

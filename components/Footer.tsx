@@ -7,7 +7,7 @@ import Magnetic from "./Magnetic";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-night px-6 py-28 text-center text-ivory">
+    <footer className="relative overflow-hidden bg-[#582637] px-6 py-28 text-center text-ivory">
       <Mandala className="absolute left-1/2 top-1/2 -ml-[35vh] -mt-[35vh] h-[70vh] w-[70vh] text-gold/20" duration={180} />
       <div className="relative">
         <motion.p
@@ -24,20 +24,20 @@ export default function Footer() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.6, duration: 1 }}
-          className="mt-5 font-sans text-xs uppercase tracking-[0.4em] text-blush"
+          className="mt-5 font-sans text-xs uppercase tracking-[0.4em] text-[#fae2cc]"
         >
           {wedding.hashtag}
         </motion.p>
         <p className="mt-8 font-sans text-xs uppercase tracking-[0.3em] text-gold">With love and regards</p>
-        <p className="mt-2 font-serif text-2xl text-ivory/80">
+        <p className="mt-2 font-serif text-2xl text-ivory/85">
           {families.groom.familyName}
         </p>
-        <p className="mt-4 text-lg text-ivory/55">See you on {wedding.displayDate}.</p>
+        <p className="mt-4 text-lg text-ivory/65">See you on {wedding.displayDate}.</p>
         <div className="mt-10">
           <Magnetic>
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="rounded-full border border-gold/60 px-6 py-3 font-sans text-xs uppercase tracking-[0.3em] text-gold transition hover:bg-gold hover:text-night"
+              className="rounded-full border border-gold/60 px-6 py-3 font-sans text-xs uppercase tracking-[0.3em] text-[#fae2cc] transition hover:bg-gold hover:text-ink"
             >
               ↑ Back to top
             </button>

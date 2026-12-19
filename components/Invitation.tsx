@@ -15,6 +15,7 @@ import Families from "./Families";
 import Marquee from "./Marquee";
 import Events from "./Events";
 import CountdownSection from "./Countdown";
+import SaveTheDateCalendar from "./SaveTheDateCalendar";
 import Gallery from "./Gallery";
 import Venue from "./Venue";
 import Rsvp from "./Rsvp";
@@ -49,6 +50,7 @@ export default function Invitation() {
       <Events />
       <Gallery />
       <CountdownSection />
+      <SaveTheDateCalendar />
       <Venue />
       {/* <Rsvp guest={guest} /> */}
       <Footer />

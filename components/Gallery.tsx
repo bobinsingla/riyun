@@ -30,7 +30,7 @@ export default function Gallery() {
   }, [active]);
 
   return (
-    <section ref={ref} className="overflow-hidden px-4 py-28 sm:px-6">
+    <section ref={ref} className="overflow-hidden bg-[#fffaf3] px-4 py-28 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <SectionTitle eyebrow="Little moments" title="Gallery" />
 
