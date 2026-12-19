@@ -5,14 +5,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ivory: "#fbf3e4",
-        blush: "#f3d9d4",
-        rose: "#c97b84",
-        wine: "#5a0f24",
-        gold: "#c5a059",
-        ink: "#2b1d20",
-        night: "#0e0612",
-        dawn: "#f6d9bf",
+        ivory: "#fffaf3",
+        blush: "#edb799",
+        rose: "#c98278",
+        wine: "#582637",
+        gold: "#c7a76a",
+        antique: "#80602f",
+        ink: "#3f3438",
+        night: "#edb799",
+        dawn: "#fae2cc",
       },
       fontFamily: {
         script: ["var(--font-script)", "cursive"],

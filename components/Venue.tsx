@@ -19,7 +19,7 @@ export default function Venue() {
   };
 
   return (
-    <section className="bg-wine/[0.05] px-6 py-28">
+    <section className="bg-[#fffaf3] px-6 py-28">
       <div className="mx-auto max-w-4xl">
         <SectionTitle eyebrow="Find us" title="The Venue" />
         <Reveal>

@@ -11,7 +11,7 @@ export default function Petals() {
 
   // Generated on the client only, so server/client markup never mismatches.
   useEffect(() => {
-    const hues = ["#f3d9d4", "#e9b4b9", "#c97b84", "#f6e3b4"];
+    const hues = ["#fae2cc", "#edb799", "#d99b83", "#582637"];
     setPetals(
       Array.from({ length: PETALS }, () => ({
         left: Math.random() * 100,

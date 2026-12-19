@@ -13,7 +13,7 @@ export default function Confetti({ trigger }: { trigger: number }) {
     if (!c || !ctx) return;
     const w = (c.width = window.innerWidth);
     const h = (c.height = window.innerHeight);
-    const colors = ["#b8913f", "#f1d48a", "#c97b84", "#f3d9d4", "#6b1f33", "#ffffff"];
+    const colors = ["#c7a76a", "#fae2cc", "#edb799", "#582637", "#fffaf3", "#d99b83"];
     const ps = Array.from({ length: 180 }, () => {
       const a = -Math.PI / 2 + (Math.random() - 0.5) * 1.4;
       const s = 10 + Math.random() * 14;

@@ -48,7 +48,7 @@ export default function Marquee() {
   );
 
   return (
-    <div className="overflow-hidden border-y border-gold/30 bg-ivory py-6" aria-hidden>
+    <div className="overflow-hidden border-y border-gold/30 bg-wine py-6 text-ivory" aria-hidden>
       <motion.div style={{ x }} className="flex w-max whitespace-nowrap font-serif text-6xl font-semibold sm:text-8xl">
         {[0, 1, 2, 3].map((k) => (
           <span key={k} className="flex">

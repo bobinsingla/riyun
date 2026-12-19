@@ -54,7 +54,7 @@ export default function CountdownSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-night px-6 py-32 text-ivory">
+    <section className="relative overflow-hidden bg-[#582637] px-6 py-32 text-ivory">
       <Mandala className="absolute left-1/2 top-1/2 -ml-[50vh] -mt-[50vh] h-[100vh] w-[100vh] text-gold/15" duration={150} />
       <div className="relative mx-auto max-w-5xl text-center">
         <motion.p
@@ -85,9 +85,9 @@ export default function CountdownSection() {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.12, duration: 0.8 }}
-                className="rounded-2xl border border-gold/30 bg-white/[0.04] py-8 backdrop-blur"
+                className="rounded-2xl border border-gold/30 bg-ivory/70 py-8 shadow-sm backdrop-blur"
               >
-                <div className="font-serif text-6xl font-semibold text-blush sm:text-7xl">
+                <div className="font-serif text-6xl font-semibold text-wine sm:text-7xl">
                   {str.split("").map((c, k) => (
                     <Digit key={k} v={c} />
                   ))}
