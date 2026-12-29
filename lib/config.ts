@@ -2,8 +2,8 @@
 // All names, dates, venues and family details below are PLACEHOLDERS: replace them with the real ones.
 
 export const wedding = {
-  bride: "Riya",
-  groom: "Tarun",
+  bride: "Nanni",
+  groom: "Nanna",
   event: "Engagement",
   // ISO date-time with timezone offset (IST = +05:30). Drives the countdown.
   date: "2027-01-17T18:00:00+05:30",
@@ -11,11 +11,11 @@ export const wedding = {
   shortDate: "17 · 01 · 2027",
   tagline: "With the blessings of their families",
   city: "Malout, Punjab",
-  hashtag: "#Riyun",
+  hashtag: "#NanneKiNanni",
   // WhatsApp number (country code, no +) for the RSVP shortcut. "" disables it.
   whatsapp: "",
   invitation:
-    "With the blessings of the Almighty and our elders, the families of Tarun and Riya joyfully invite you to grace the occasion of their engagement. Your presence and good wishes will make our celebration truly memorable.",
+    "With the blessings of the Almighty and our elders, the families of Nanna and Nanni joyfully invite you to grace the occasion of their engagement. Your presence and good wishes will make our celebration truly memorable.",
   // Optional looping hero background video, e.g. "/videos/hero.mp4" (put the file in /public/videos)
   heroVideo: "",
   // Optional music file, e.g. "/music/theme.mp3" (put it in /public/music).
@@ -26,7 +26,7 @@ export const wedding = {
 export const families = {
   groom: {
     label: "The Groom",
-    person: "Tarun",
+    person: "Nanna",
     relation: "son of",
     parents: ["Shri Tarvinder Garg", "Smt. Alka Garg"],
     blessingsFrom: ["Shri Ruldu Ram", "Smt. Kalawanti"],
@@ -35,7 +35,7 @@ export const families = {
   },
   bride: {
     label: "The Bride",
-    person: "Riya",
+    person: "Nanni",
     relation: "daughter of",
     parents: ["Shri Sanjeev Garg", "Smt. Neena Garg"],
     blessingsFrom: [],
